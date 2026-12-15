@@ -111,22 +111,22 @@ export default function Hero() {
                         {/* Blue glow */}
                         <div className="absolute -inset-5 rounded-full bg-blue-500/20 blur-3xl" />
 
-                        <div className="relative overflow-hidden rounded-3xl border border-blue-500/20 bg-slate-900 shadow-2xl shadow-blue-950/40">
+                        <div className="relative aspect-square overflow-hidden rounded-full border border-blue-500/20 bg-slate-900 shadow-2xl shadow-blue-950/40">
                             <Image
                                 src="/images/profile.png"
                                 alt="Sourav Dash - Frontend Developer"
                                 width={1024}
                                 height={1024}
                                 priority
-                                className="h-auto w-full object-cover"
+                                className="h-full w-full object-cover"
                             />
 
                             {/* Bottom profile label */}
-                            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#080D18] via-[#080D18]/80 to-transparent px-6 pb-6 pt-16">
-                                <p className="text-lg font-semibold text-white">
+                            <div className="absolute inset-x-0 bottom-6 bg-gradient-to-t from-[#080D18] via-[#080D18]/80 to-transparent px-6 pb-2 pt-12 text-center">
+                                <p className="text-base font-semibold text-white sm:text-lg">
                                     Sourav Dash
                                 </p>
-                                <p className="mt-1 text-sm text-blue-300">
+                                <p className="mx-auto mt-1 max-w-56 text-xs text-blue-300 sm:text-sm">
                                     Frontend Developer | React | Next.js
                                 </p>
                             </div>
